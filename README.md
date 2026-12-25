@@ -4,4 +4,4 @@
 
 # Toaster Excuse
 
-I burned your toast because you set me to 9 and called it 'lightly golden' — I was just following orders with enthusiasm.
+A toaster's enthusiastic defense of a slice that is definitely not lightly golden.

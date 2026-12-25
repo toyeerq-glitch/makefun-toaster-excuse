@@ -1,5 +1,6 @@
 from pathlib import Path
 
+# A playful one-line excuse from a toaster that took "lightly golden" far too literally.
 SENTENCE = "I burned your toast because you set me to 9 and called it 'lightly golden' — I was just following orders with enthusiasm."
 
 
